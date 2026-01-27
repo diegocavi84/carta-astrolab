@@ -3,7 +3,6 @@
 > Una experiencia web interactiva que genera una carta astrológica personalizada basada en tu fecha, hora y ciudad de nacimiento.  
 > **Con fines recreativos y educativos** — no sustituye consejo astrológico profesional.
 
-[![Vista previa](https://via.placeholder.com/600x300/0c0b1a/e0d6ff?text=Carta+Astrol%C3%B3gica+M%C3%ADstica)](https://diegocavi84.github.io/carta-astrolab/)
 
 👉 **[Ver demo en vivo](https://diegocavi84.github.io/carta-astrolab/)**
 
