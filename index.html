@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>✨ Carta Astrológica</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Playfair+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🔮 Tu Carta Astrológica</h1>
+    <form id="birthForm">
+      <label for="date">Fecha de nacimiento:</label>
+      <input type="date" id="date" required />
+
+      <label for="time">Hora de nacimiento:</label>
+      <input type="time" id="time" value="12:00" />
+
+      <label for="city">Ciudad:</label>
+      <input type="text" id="city" placeholder="Ej: París, Tokio..." required />
+
+      <button type="submit">Generar Carta</button>
+    </form>
+
+    <div id="result" class="hidden">
+      <h2>✨ Tu Perfil Cósmico</h2>
+      <p><strong>Signo Solar:</strong> <span id="sign"></span></p>
+      <p><strong>Ascendente:</strong> <span id="rising"></span></p>
+      <p><strong>Hoy:</strong> <span id="prediction"></span></p>
+      <div id="advice"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
