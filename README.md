@@ -37,5 +37,5 @@
 
 1. Clona este repositorio:
    ```bash
-   git clone https://github.com/tu-usuario/carta-astrolab.git
+   git clone https://github.com/diegocavi84/carta-astrolab.git
    cd carta-astrolab
